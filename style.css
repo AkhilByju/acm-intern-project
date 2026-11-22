@@ -41,3 +41,17 @@ footer {
     font-size: 14px;
     margin-top: 30px;
 }
+
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    nav a {
+        margin-right: 8px;
+    }
+
+    section {
+        padding: 10px;
+    }
+}
